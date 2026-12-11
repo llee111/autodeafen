@@ -1,7 +1,7 @@
 {
-	"geode": "5.0.0",
+	"geode": "6.1.0",
 	"gd": {
-		"win": "2.209"
+		"win": "*"
 	},
 	"version": "v1.0.0",
 	"id": "yourname.autodeafen",
